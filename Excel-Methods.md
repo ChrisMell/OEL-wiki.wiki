@@ -3,6 +3,7 @@ The ExcelMethods class contains a series of methods that handle basic data opera
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel1.png)
 
 The methods and their functions are listed below:
+
 **writeToExcel** - takes a map and writes the data from the map to an excel workbook, which it saves at the remote location specified in the output.properties filed.
 
 **readFromExcel** – given a file name, this method will locate the file at the remote location, configured in the output.properties file, and return the file’s data, in the form of a tree map.
@@ -39,6 +40,7 @@ When the three sections above are combined, the result is a test step definition
 ## Using the updateExcel() method:
 Rather than adding new data to an existing file, this method replaces all existing data with the user-provided new map of data.
 As a result, this method is normally used in conjunction with other data handling methods, to fulfil the “update” functionality required by the test case.
+
 An example of this implementation is seen in the addElementTableDataToExcel() method, found in the CommonDataHandlerMethods class, which updates the file with additional columns and rows of data, taken from a table in the web-app ui.
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel7.png)
 
