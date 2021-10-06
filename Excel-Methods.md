@@ -22,7 +22,7 @@ Upon successfully retrieving data from the database, the rows containing the val
 
 For this demonstration, a single row is required, permitting the tester to use an ‘if’ statement to iterate to the next row in the result set. However, for multiple rows, placing resultSet.next() within the condition clause of a while loop will allow the tester to iterate through multiple rows. 
 
-Once arrived at the appropriate row, the tester can retrieve values and store them in variables and/or arrays, in preparation for the next step.
+Once arrived at the appropriate row, the tester can retrieve values from the 'resultset' variable, using any of its "getter" methods, and store them in variables and/or arrays, in preparation for the next step.
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel3.png)
 
 ### Create a map from the result Set:
