@@ -90,3 +90,5 @@ public void adminQueriesTheDatabaseAndGetsTheCoeNumber(Actor actor) throws Datab
     dbHelper.closeConnection();
 }
 ```
+
+# With Parameters
