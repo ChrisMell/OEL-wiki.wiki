@@ -1,12 +1,19 @@
 # Writing Step Definitions to Query the Database
 
 ## Prerequisites
-1. Set up your db.properties file with the parameters for the database
+1. Set up your db.properties file in the src/main/resources with the parameters for accessing the database. It's a simple text file containing the following information
+```
+databaseName=name of the database
+user=your username
+password=your password
+```
 
 ## Creating Java Classes
 
 1. Create a java class for storing queries as strings if your package doesn't have one already. Put the sql query in a public static string variable
-```public static String QUERY_STRING = "This is your sql query. Variables can be written as a question mark like this (column = ?);";```
+```
+public static String QUERY_STRING = "This is your sql query. Variables can be written as a question mark like this (column = ?);";
+```
 2. Create a java class for executing the query. Copy and paste the following code after the package name
 ```
 import database.QueryOperation;
@@ -42,20 +49,34 @@ public class ExampleExecuteClassName implements QueryOperation {
 @And({actor} gets active providers from the database with current year {word})
 Public getsActiveProviders(Actor actor, String year) {}
 ```
-2. Create DBHelper object
-```DBHelper dbHelper = new DBHelper();```
+2. Create a DBHelper object
+```
+DBHelper dbHelper = new DBHelper();
+```
 3. Add the execute query command method and store it in a ResultSet variable
-```ResultSet resultSet = dbHelper.executeQueryCommand(new ExampleExecuteClassName(dbHelper.getConnection()));```
+```
+ResultSet resultSet = dbHelper.executeQueryCommand(new ExampleExecuteClassName(dbHelper.getConnection()));
+```
 4. Paste the following code after getting the ResultSet to check if the data was retrieved
-```actor.wasAbleTo(Ensure.that(resultSet.next()).isTrue().orElseThrow(new DatabaseConnectionException("No records returned from the database")));```
+```
+actor.wasAbleTo(Ensure.that(resultSet.next()).isTrue().orElseThrow(new DatabaseConnectionException("No records returned from the database")));
+```
 5. Use the ResultSet method getString to save the data required for the test case in global string variables. Pass the name of the column as a parameter to the method.
-```variableName = resultSet.getString("ColumnName");```
+```
+variableName = resultSet.getString("ColumnName");
+```
 6. OPTIONAL: log the variable to the console using this line
-```logger.info("COENumber: " + coeString);```
+```
+logger.info("COENumber: " + coeString);
+```
 Be sure to use this line at the start of the class to create the logger global variable
-```private static final Logger logger = (Logger) LoggerFactory.getLogger(ExampleStepDefinitions.class);```
+```
+private static final Logger logger = (Logger) LoggerFactory.getLogger(ExampleStepDefinitions.class);
+```
 7. Close the db connection at the end of the method
-```dbHelper.closeConnection();```
+```
+dbHelper.closeConnection();
+```
 
 Your step definition should look like this
 ```
