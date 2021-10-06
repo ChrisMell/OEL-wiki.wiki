@@ -34,14 +34,16 @@ After adding all rows of data (object arrays), to the map, the tester may now pa
 Invoke the writeToExcel() method, parse the data map into, along with the name that you would like to give the file, and finally wrap it in a try-catch block to accommodate file-handling exceptions.
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel5.png)
 
-When the three sections above are combined, the result is a test step definition that retrieves some values from the database, creates a map containing the data, and saves the data into an excel file, located in the place of the tester’s choosing.
+When the three sections above are combined, the result is a test step definition that retrieves some values from the database, creates a map containing the data, and saves the data into an excel file, located in the place of the tester’s choosing:
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel6.png)
 
 ## Using the updateExcel() method:
+Using the updateExcel() method is the same as the writeToExcel() method; the difference being that writeToExcel() creates a new file, while the updateExcel() method replaces the information in an existing file new data, specified by the user.
+
 Rather than adding new data to an existing file, this method replaces all existing data with the user-provided new map of data.
 As a result, this method is normally used in conjunction with other data handling methods, to fulfil the “update” functionality required by the test case.
 
 An example of this implementation is seen in the addElementTableDataToExcel() method, found in the CommonDataHandlerMethods class, which updates the file with additional columns and rows of data, taken from a table in the web-app ui.
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel7.png)
 
-Using the updateExcel() method is the same as the writeToExcel() method; the difference being that writeToExcel() creates a new file, while the updateExcel() method replaces the information in an existing file new data, specified by the user.
+
