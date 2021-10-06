@@ -8,11 +8,14 @@ user=your username
 password=your password
 ```
 
+# Query Without Parameters
+
 ## Creating Java Classes
 
 1. Create a java class for storing queries as strings if your package doesn't have one already. Put the sql query in a public static string variable
 ```
-public static String QUERY_STRING = "This is your sql query. Variables can be written as a question mark like this (column = ?);";
+public static String QUERY_STRING = "This is your sql query without parameters " + 
+                                    "You can concatenate the string to break it up just like a normal string;";
 ```
 2. Create a java class for executing the query. Copy and paste the following code after the package name
 ```
@@ -46,8 +49,8 @@ public class ExampleExecuteClassName implements QueryOperation {
 
 1. Write the step definition in the gherkin and create the java function in the appropriate class file. Add whatever parameters you need to the cucumber tag and the function signature 
 ```
-@And({actor} gets active providers from the database with current year {word})
-Public getsActiveProviders(Actor actor, String year) {}
+@And("{actor} runs the query without parameters")
+Public void runsTheQueryWithoutParameters(Actor actor) {}
 ```
 2. Create a DBHelper object
 ```
@@ -80,8 +83,8 @@ dbHelper.closeConnection();
 
 Your step definition should look like this
 ```
-@When("{actor} queries the database and gets the coe number")
-public void adminQueriesTheDatabaseAndGetsTheCoeNumber(Actor actor) throws DatabaseConnectionException, SQLException {
+@And("{actor} runs the query without parameters")
+public void runsTheQueryWithoutParameters(Actor actor) throws DatabaseConnectionException, SQLException {
     DBHelper dbHelper = new DBHelper();
     ResultSet resultSet = dbHelper.executeQueryCommand(new DemoCOEQuery(dbHelper.getConnection()));
     actor.wasAbleTo(Ensure.that(resultSet.next()).isTrue().orElseThrow(new DatabaseConnectionException("No records returned from the database")));
@@ -91,4 +94,4 @@ public void adminQueriesTheDatabaseAndGetsTheCoeNumber(Actor actor) throws Datab
 }
 ```
 
-# With Parameters
+# Query With Parameters
