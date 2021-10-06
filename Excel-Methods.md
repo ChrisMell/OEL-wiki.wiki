@@ -20,7 +20,7 @@ After running a SQL query and storing the results in a result set, there are thr
 ### Extract the results:
 Upon successfully retrieving data from the database, the rows containing the values to work with are stored in a result set (ResultSet resultSet). You can then iterate over the rows contained in the result set by the use of the .next() method. 
 
-For this demonstration, a single row is required, permitting the tester to use a single ‘if’ statement to iterate to the next row in the result set. However, for multiple rows, placing resultSet.next() within the condition clause of a while loop will allow the tester to iterate through multiple rows. 
+For this demonstration, a single row is required, permitting the tester to use an ‘if’ statement to iterate to the next row in the result set. However, for multiple rows, placing resultSet.next() within the condition clause of a while loop will allow the tester to iterate through multiple rows. 
 
 Once arrived at the appropriate row, the tester can retrieve values and store them in variables and/or arrays, in preparation for the next step.
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel3.png)
