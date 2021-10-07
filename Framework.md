@@ -33,7 +33,7 @@ Settings” --> Confirm elevation with credentials --> Click “Environment Vari
 1.	IntelliJ Installation 
 https://www.jetbrains.com/idea/download/
 1.	Downloading the repository 
-https://github.com/donovanolivarez-ey/oelTAF - this is the link to Donovan’s project
+https://github.com/DELFlorida/oelTAF
  
 ## Framework Components - Main
 
