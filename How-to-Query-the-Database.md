@@ -12,7 +12,7 @@ password=your password
 
 ### Query Class
 
-1. Create a java class for storing queries as strings if your package doesn't have one already. To maintain naming conventions, give it a name in the form {PackageName}Queries.java. This example will use ExampleQueries.java.
+1. Create a Java class for storing queries as strings if your package doesn't have one already. To maintain naming conventions, give it a name in the form {PackageName}Queries.java. This example will use ExampleQueries.java.
 
 2. Put the sql query in a public static string variable.
 ```
@@ -31,7 +31,7 @@ public static String QUERY_STRING = "This is your sql query without parameters. 
 
 ### Execute Query Class
 
-1. Create a java class for executing the query. To maintain naming conventions, give it a name in the form {QueryName}Query.java. The class needs three things to function; a Connection global variable, a constructor, and an overridden execute method that contains the PreparedStatement and returns a ResultSet. You can copy and paste the following code after the package name to handle all three of these requirements
+1. Create a Java class for executing the query. To maintain naming conventions, give it a name in the form {QueryName}Query.java. The class needs three things to function; a Connection global variable, a constructor, and an overridden execute method that contains the PreparedStatement and returns a ResultSet. You can copy and paste the following code after the package name to handle all three of these requirements
 ```
 import database.QueryOperation;
 
@@ -118,7 +118,7 @@ public class QueryStringQuery implements QueryOperation {
 
 ## Building the Step Definition
 
-1. Write the step definition in the gherkin and create the java function in the appropriate class file.
+1. Write the step definition in the gherkin and create the Java function in the appropriate class file.
 ```
 @And("{actor} runs the query without parameters")
 Public void runsTheQueryWithoutParameters(Actor actor) {}
