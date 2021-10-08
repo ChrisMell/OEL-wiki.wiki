@@ -38,7 +38,7 @@ After some time, the ‘Unlock Jenkins’ page should appear. Enter the Administ
 
 
  
-Click ‘Continue’, then click ‘Select plugins to install’
+5. Click ‘Continue’, then click ‘Select plugins to install’
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins5.png)
 
@@ -46,7 +46,7 @@ Click ‘Continue’, then click ‘Select plugins to install’
 
  
  
-5. Ensure the following plugins are installed:
+6. Ensure the following plugins are installed:
 	Pipeline,
 	GitHub Branch Source,
 Pipeline: GitHub Groovy Libraries,
@@ -57,10 +57,10 @@ LDAP,
 Email Extension,
 Serenity.
 
-Click ‘install’.
+7. Click ‘install’.
 Note: if any of the above plugins are not installed, search for them in the field at the top of the page,  click the checkbox next to them to select the plugin, and THEN click install.
 
-6. After installing the plugins, the user is taken to the next page, where the ‘First Admin User’ is created.
+8. After installing the plugins, the user is taken to the next page, where the ‘First Admin User’ is created.
 Enter information of your choosing into the requisite fields, and click ‘save and continue’
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins7.png)
@@ -73,9 +73,9 @@ If running on a local machine, and port 8080 has no conflicts, the URL may be le
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins8.png)
 
  
-Click ‘Save and Finish.’
+9. Click ‘Save and Finish.’
 
-7. Now click on ‘Start using Jenkins’ to arrive at your Jenkins dashboard.
+10. Now click on ‘Start using Jenkins’ to arrive at your Jenkins dashboard.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins9.png)
 
