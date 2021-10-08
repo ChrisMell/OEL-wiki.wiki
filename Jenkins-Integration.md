@@ -1,4 +1,4 @@
-### Pre-requisites:
+### Pre-requisites
 
 Java 11 SDK installed
 
@@ -12,7 +12,7 @@ Maven installed
 
 An existing Git repository with SSH authentication
 
-### Installing Jenkins:
+### Installing Jenkins
 Navigate to the Jenkins website: https://jenkins.io
  
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins1.png)
@@ -87,13 +87,13 @@ Note: this Jenkins dashboard and related pages will be accessible as long as the
 To start the instance again: navigate to the location of the Jenkins.war file, in explorer, open CMD, and enter the following command: 
 java -jar Jenkins.war
 
-### Configuring Jenkins SSH Credentials:
+### Configuring Jenkins SSH Credentials
 Note: a separate set of SSH credentials must be generated for Jenkins to use, to gain access to the Git repository.
 
 Please refer to the following resource:
 https://www.geeksforgeeks.org/jenkins-and-git-integration-using-ssh-key/
 
-### Creating and Configuring a Jenkins Job:
+### Creating and Configuring a Jenkins Job
 Click on ‘New Item,’ in the side panel, to create a new Jenkins job. 
 Then select ‘Pipeline’ from the menu of item types and click ‘OK’ 
 
@@ -152,7 +152,7 @@ Your Dashboard should now have a job listed in the main view port.
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins17.png)
 
 
-### Create the Jenkins File:
+### Create the Jenkins File
 Open your IDE, right-click on your project root, and create a new file; name the file according to what you entered in the ‘Script Path’ field, when you created the Jenkins Job.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins18.png)
@@ -199,7 +199,7 @@ You can verify that the Jenkins file has been pushed by navigating to the branch
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins20.png)
 
 
-### Running the Jenkins Job:
+### Running the Jenkins Job
 Ensure that the latest code has been pushed to the repository from which Jenkins will execute the tests.
 Log back into Jenkins and arrive at the dashboard.
 Hover over the Jenkins Job until a downward arrow appears on the right of it.
