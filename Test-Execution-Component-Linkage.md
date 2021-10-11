@@ -31,6 +31,15 @@ Each step can be linked by cucumber tags (given, when, then), to a step definiti
 
 The feature files can be found in the src/test/resources/features directory of the project. They are also further organized into folders by iteration.
 
+### Creating a Feature
+1. Right-click the folder, within the features directory mentioned above, and select new file.
+
+2. Give the file a name, and be sure to enter the '.feature' extension at the end of it, so that Serenity/Selenium will recognize it as a feature file.
+
+3. Enter a tag name at the top of the newly-created file, beginning with the @ symbol, to be referenced by the Test Runner later, when the test is executed.
+
+4. 
+
 ### Tags and Test Runners 
 Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the gherkin and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
 
