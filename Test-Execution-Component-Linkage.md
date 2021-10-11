@@ -25,7 +25,7 @@ The feature files contain the scenarios written in Gherkin that contain the step
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution2.png)
 
-Each step can be linked by cucumber tags to a step definition method, which can be found in one of the packages described in the ‘_Framework Components – Test_’ section of this document. 
+Each step can be linked by cucumber tags (given, when, then), to a step definition method, which can be found in one of the packages described in the ‘_Framework Components – Test_’ section of this document. 
 
 ![](https://github.com/ChrisMell/OEL-wiki/blob/main/images/execution/execution3.png)
 
