@@ -6,3 +6,4 @@
 [How to Execute Tests](https://github.com/ChrisMell/OEL-wiki/wiki/Executing-Tests)<br>
 # Additional Information
 [How to Query the Database](https://github.com/ChrisMell/OEL-wiki/wiki/How-to-Query-the-Database)<br>
+[Integration with Jenkins](https://github.com/ChrisMell/OEL-wiki/wiki/Jenkins-Integration)
