@@ -5,8 +5,10 @@ The following sections describes each component in the abovementioned arrangemen
 ### Test Runner Setup 
 Test runners are java unit test classes found in the src/test/java directory. They contain an empty class with the two following tags:
 
-**@RunWith(CucumberWithSerenity.class)** - informs the program of which version of cucumber to use. 
-**@CucumberOptions()** - contains information about the tags that the specific test runner will target, 
+**@RunWith(CucumberWithSerenity.class)** - informs the program of which version of cucumber to use.
+ 
+**@CucumberOptions()** - contains information about the tags that the specific test runner will target
+ 
 **plugins** - any plugins used, the **gluecode** (step definitions), and the **feature** directory location where the feature files are located. There is a test runner for each iteration, the only difference in the files being the tags used. For example, the iteration 1 test runner uses the tag ‘@i1’.
 ### Features 
 The feature files contain the scenarios written in Gherkin that contain the steps of the automated tests. Each step can be linked by cucumber tags to a step definition method, which can be found in one of the packages described in the ‘Framework Components – Test’ section of this document. The feature files can be found in the src/test/resources/features directory of the project. They are also further organized into folders by iteration.
