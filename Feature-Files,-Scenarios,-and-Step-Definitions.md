@@ -61,7 +61,7 @@ Scenario Outline: Both Scenarios in One
 ```
 
 # Creating a Step Definition File
-In the src/test/java directory, create a new package if one is needed. 
+In the src/test/java directory, create a new package if one is needed. Otherwise, you can work in a preexisting one.
 
 ## Adding a New Step Definition
 Let's say you have a Gherkin step that says `Given user selects option buy` where _user_ is the name of the actor and _buy_ is a parameter you want to pass to the function. You can create a new step definition by hovering the mouse over the step and clicking on _Create step definition_ on the popup. From here, you can either create a new Java class file or add the step definition to a preexisting file.
@@ -83,29 +83,29 @@ public void selectsOption(Actor actor, String option) {
 
 At this point, you can begin working on adding the Java code to perform the step. The next section will provide action steps unique to Serenity that you are likely to use.
 
-## Common Serenity Action Steps
+### Common Serenity Action Steps
 This page has common tools included in Serenity libraries which will be useful for automating the test cases. More information on these tools can be found on the [Serenity BDD Book](https://serenity-bdd.github.io/theserenitybook/latest/screenplay-selenium-tasks.html).
 
-### Click
+#### Click
 Use this library to click on elements which are clickable such as buttons and dropdowns.
 ```
 Click.on(PackageObjects.PAGEOBJECT_TARGET_VARIABLE)
 ```
 
-### Enter
+#### Enter
 Use this library to type a value into a text field. A general example looks like this
 ```
 Enter.theValue("Text").into(PackageObjects.PAGEOBJECT_TARGET_VARIABLE)
 ```
 
-### SelectFromOptions
+#### SelectFromOptions
 Use this to open a dropdown menu and make a selection.
 ```
 SelectFromOptions.byVisibleText("Text").from(PackageObjects.PAGEOBJECT_TARGET_VARIABLE)
 ```
 Note that dropdowns can be be tricky.
 
-### Ensure
+#### Ensure
 Use this to perform fluent assertions whenever a particular value needs to be verified.
 ```
 Ensure.that(PackageObjects.PAGEOBJECT_TARGET_VARIABLE).isDisplayed()
@@ -113,7 +113,7 @@ Ensure.that(PackageObjects.PAGEOBJECT_TARGET_VARIABLE).isDisplayed()
 You will need to include `import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.*;` so the isDisplayed() method works.
 More methods for Serenity ensure can be found [here](https://serenity-bdd.github.io/theserenitybook/latest/serenity-screenplay-ensure.html).
 
-### WaitUntil
+#### WaitUntil
 Use this to add an implicit wait for when you want the test execution to wait for a certain property to be true.
 ```
 WaitUntil.the(PackageObjects.PAGEOBJECT_TARGET_VARIABLE, isClickable())
