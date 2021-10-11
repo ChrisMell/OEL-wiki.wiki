@@ -33,7 +33,7 @@ Settings” --> Confirm elevation with credentials --> Click “Environment Vari
         - JAVA_HOME: <path to your JDK folder containing bin> - e.g C:\Program Files\Java\jdk-11.0.10 
         - CLASSPATH: %JAVA_HOME%\lib\tools.jar (as is) 
 1.	[IntelliJ Installation](https://www.jetbrains.com/idea/download/) - This is our recommended IDE. IntelliJ has built in components for performing Git operations, creating run/debug configurations, and executing Maven goals.
-1.	Downloading the repository - Go to [this link](https://github.com/DELFlorida/oelTAF) and perform a 'git clone' to copy the repository to your local machine.
+1.	Downloading the repository - Go to [this link](https://github.com/DELFlorida/oelTAF) and perform a 'git clone' to copy the repository to your local machine. This can be done from the web page or in IntelliJ.
  
 ## Framework Components - Main
 
