@@ -12,7 +12,7 @@ They contain an empty class with the two following tags:
 **@RunWith(CucumberWithSerenity.class)** - informs the program of which version of cucumber to use.
  
 **@CucumberOptions()** - contains the following information: 
-* **tags** - prefixed by the '@' symbol, these pieces of text correspond to the same text located above features and scenarios, in the feature file, that specify which test the test runner will run.
+* **tags** - prefixed by the '@' symbol, these pieces of text correspond to the same text, located above features and scenarios, in the feature file, that specify which test the test runner will run.
 * **plugins** - any plugins used in the framework
 * **gluecode** - points to the folders within the project directory that contain the step definitions, used in the target test.
 * **feature** - points to the folders within the project directory that contain the feature files, used in the target test. 
