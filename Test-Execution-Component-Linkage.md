@@ -3,7 +3,10 @@ In order to successfully execute tests, several classes and files must be create
 The following sections describes each component in the abovementioned arrangement, and how they connect with each other to facilitate a successful test execution.
  
 ### Test Runner Setup 
-Test runners are java unit test classes found in the src/test/java directory. They contain an empty class with the two following tags:
+Test runners are java unit test classes found in the src/test/java directory. 
+![Test runner and directory location](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution1.png)
+
+They contain an empty class with the two following tags:
 
 **@RunWith(CucumberWithSerenity.class)** - informs the program of which version of cucumber to use.
  
