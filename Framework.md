@@ -1,20 +1,22 @@
-## Introduction 
-### Test Automation Framework
+## Introduction
+
+The following section provide a high level overview of the DEL Test Automation Framework and Serenity BDD, the automation libraries used to create the framework.
+
+### DEL Test Automation Framework
  
-oelTAF is a test automation framework (TAF) that leverages Serenity libraries, which allows for test cases to be quickly automated in a way that’s readable and business friendly. Testers can use a Maven command to run the test cases in Chrome, Firefox, and/or Edge browsers. The TAF also uses Jenkins server for automated deployment. 
+delTAF is a test automation framework (TAF) that leverages Serenity libraries, which allows for test cases to be quickly automated in a way that’s readable and business friendly. It's currently capable of running UI tests, but with future development, it can be extended to perform API and database testing. Testers can use a Maven command to run the test cases in Chrome, Firefox, and/or Edge browsers. The TAF also uses Jenkins server for automated deployment. 
 
 ### Serenity BDD
  
-Serenity is a behavior driven development (BDD) library that offers several advantages for the test team. It contains built in libraries to handle common testing requirements, meaning most of the work of constructing the framework has already been done. It’s completely open source and has a dedicated and lively community of users that can provide answers to troubleshooting questions. Serenity comes with tools for documentation and generating detailed reports of the execution results. 
+Serenity is a behavior driven development (BDD) library that offers several advantages for the test team. It contains built in libraries to handle common testing requirements, meaning all you need to do is include the libraries to do what you need. It’s completely open source and has a dedicated and lively community of users that can provide answers to troubleshooting questions. Serenity comes with tools for documentation and generating detailed reports of the execution results. 
  
 ### Pre-Requisite Knowledge Resources 
-[Java](https://www.w3schools.com/java/)
-
-[Cucumber](https://cucumber.io/docs/guides/)
-
-[Gherkin](https://cucumber.io/docs/gherkin/)
-
-[Serenity](https://serenity-bdd.github.io/theserenitybook/latest/index.html)
+| Resource| Purpose |
+|---------|---------|
+| [Java](https://www.w3schools.com/java/) | Programming language used by the framework |
+| [Cucumber](https://cucumber.io/docs/guides/) | Testing software for writing BDD tests |
+| [Gherkin](https://cucumber.io/docs/gherkin/) | Language used by Cucumber in the feature files |
+| [Serenity](https://serenity-bdd.github.io/theserenitybook/latest/index.html) | Libraries for writing automated tests |
  
 ## Getting Started 
 1.	GitHub Account - The first step is to get a GitHub account to be added as a collaborator to the repository. To get a Github account navigate to https://github.com/signup
@@ -30,10 +32,8 @@ Settings” --> Confirm elevation with credentials --> Click “Environment Vari
         - Setup new system variables (Click “New”) 
         - JAVA_HOME: <path to your JDK folder containing bin> - e.g C:\Program Files\Java\jdk-11.0.10 
         - CLASSPATH: %JAVA_HOME%\lib\tools.jar (as is) 
-1.	IntelliJ Installation 
-https://www.jetbrains.com/idea/download/
-1.	Downloading the repository 
-https://github.com/DELFlorida/oelTAF
+1.	[IntelliJ Installation](https://www.jetbrains.com/idea/download/) - This is our recommended IDE. IntelliJ has built in components for performing Git operations, creating run/debug configurations, and executing Maven goals.
+1.	Downloading the repository - Go to [this link](https://github.com/DELFlorida/oelTAF) and perform a 'git clone' to copy the repository to your local machine.
  
 ## Framework Components - Main
 
