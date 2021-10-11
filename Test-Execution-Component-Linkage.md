@@ -5,7 +5,7 @@ The following sections describes each component in the abovementioned arrangemen
 ### Test Runner Setup 
 Test runners are java unit test classes found in the src/test/java directory.
  
-![Test runner and directory location](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution1.png)
+![Test runner and directory location](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution11.png)
 
 They contain an empty class with the two following tags:
 
