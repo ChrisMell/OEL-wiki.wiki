@@ -21,9 +21,14 @@ There is a test runner for each iteration, the only difference in the files bein
 
 
 ### Features 
-The feature files contain the scenarios written in Gherkin that contain the steps of the automated tests. Each step can be linked by cucumber tags to a step definition method, which can be found in one of the packages described in the ‘Framework Components – Test’ section of this document. The feature files can be found in the src/test/resources/features directory of the project. They are also further organized into folders by iteration.
+The feature files contain the scenarios written in Gherkin that contain the steps of the automated tests. Each step can be linked by cucumber tags to a step definition method, which can be found in one of the packages described in the ‘Framework Components – Test’ section of this document. 
+
+The feature files can be found in the src/test/resources/features directory of the project. They are also further organized into folders by iteration.
+
 ### Tags and Test Runners 
 Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the gherkin and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
+
+
 In this framework, each feature file can be grouped in only one iteration. Therefore, every feature is given a tag for the iteration that it was developed in that applies to the whole feature. Iteration 1 features all have the tag ‘@i1’ above the feature keyword.
 ### Test Execution - Update db.Properties 
 Db.properties is a file that each user needs to create in the src/main/resources directory. It is a text file containing necessary parameters for accessing the database. Here are the parameters and their values:
