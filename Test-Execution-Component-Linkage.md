@@ -42,8 +42,17 @@ The feature files can be found in the **src/test/resources/features** directory 
 
 5. The following step is optional: you may create a background, which consists of steps that will run before the steps listed in the Scenario; conversely, you may leave the background out of the feature file, and the steps in the Scenario alone will run, without consequence.
 
-6. Create a scenario, with a tag name to be referenced by the test runner, again. 
-note: Each Gherkin step, written within the Scenario or background must be prefixed by a Gherkin step tag (which is not the same as a Test Runner tag): 'given,' 'when,' 'then.'
+6. Create a scenario, with a tag name to be referenced by the test runner, again.
+ 
+7. write out the steps intended to be performed during the test execution.
+
+note: 
+
+* Each Gherkin step, written within the Scenario or background must be prefixed by a Gherkin step tag (which is not the same as a Test Runner tag): 'given,' 'when,' 'then.'
+
+* Each test step must match a step definition method located in the step definition file (to be shown in the next section).
+
+
 
 ### Tags and Test Runners 
 Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the gherkin and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
