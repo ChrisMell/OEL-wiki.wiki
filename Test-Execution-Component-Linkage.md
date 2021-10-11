@@ -25,6 +25,8 @@ The feature files contain the scenarios written in Gherkin that contain the step
 
 The feature files can be found in the src/test/resources/features directory of the project. They are also further organized into folders by iteration.
 
+![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution2.png)
+
 ### Tags and Test Runners 
 Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the gherkin and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
 
