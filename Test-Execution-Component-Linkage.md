@@ -1,4 +1,7 @@
-## Executing Tests 
+## Execution Components
+In order to successfully execute tests, several classes and files must be created, properly placed, and correctly linked to each other.
+The following sections describes each component in the abovementioned arrangement, and how they connect with each other to facilitate a successful test execution.
+ 
 ### Test Runner Setup 
 Test runners are java unit test classes found in the src/test/java directory. They contain an empty class with two tags One is a **@RunWith(CucumberWithSerenity.class)** tag letting the program know which version of cucumber to use. The other is **@CucumberOptions()** which contains information about the tags that the specific test runner will target, any plugins used, the **gluecode** (step definitions), and the **feature** directory location where the feature files are located. There is a test runner for each iteration, the only difference in the files being the tags used. For example, the iteration 1 test runner uses the tag ‘@i1’.
 ### Features 
