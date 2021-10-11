@@ -1,5 +1,5 @@
 # Creating a Feature File
-In the src/test/resources/features directory, navigate into the folder for the iteration you are working in and create a new file. Use the .feature extension when naming it. On the first line, add the tag for the iteration in the form `@i#`, where the # symbol is the iteeration number. On the second line, write `Feature:` followed by a descriptive name of the feature file.
+In the src/test/resources/features directory, navigate into the folder for the iteration you are working in and create a new file. Use the .feature extension when naming it. On the first line, add the tag for the iteration in the form `@i#`, where the # symbol is the iteration number. On the second line, write `Feature:` followed by a descriptive name of the feature file.
 
 The file should look like this
 ```
@@ -64,3 +64,4 @@ Scenario Outline: Both Scenarios in One
 In the src/test/java directory, create a new package if one is needed. 
 
 ## Adding a New Step Definition
+Let's say you have a Gherkin step that says `Given user selects option buy` where _user_ is the name of the actor and _buy_ is a parameter you want to pass to the function. You can create a new step definition by hovering the mouse over the step and clicking on _Create step definition_ on the popup. From here, you can either create a new Java class file or add the step definition to a preexisting file.
