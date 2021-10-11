@@ -80,6 +80,9 @@ Your Cucumber tag and Java function should look something like this.
 public void selectsOption(Actor actor, String option) {
 }
 ```
+After you make this change, IntelliJ should automatically highlight the parameters in the Gherkin step.
+
+![Finished Step Definition](https://github.com/ChrisMell/OEL-wiki/blob/main/images/featurefiles/finished_step_definition.png)
 
 At this point, you can begin working on adding the Java code to perform the step. The next section will provide action steps unique to Serenity that you are likely to use.
 
