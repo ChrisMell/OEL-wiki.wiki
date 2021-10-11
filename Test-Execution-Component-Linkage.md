@@ -7,7 +7,7 @@ Test runners are java unit test classes that connect other requisite components 
  
 ![Test runner and directory location](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution11.png)
 
-They are simple classes, located in the **src/test/java directory**, that the tester creates by entering the following tags:
+They are simple classes, located in the **src/test/java** directory, that the tester creates by entering the following tags:
 
 **@RunWith(CucumberWithSerenity.class)** - informs the program of which version of cucumber to use.
  
