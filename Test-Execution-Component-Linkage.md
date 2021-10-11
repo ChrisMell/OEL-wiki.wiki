@@ -7,7 +7,7 @@ Test runners are java unit test classes that connect other requisite components 
  
 ![Test runner and directory location](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution11.png)
 
-They are simple classes, located in the src/test/java directory, that the tester creates by entering the following tags:
+They are simple classes, located in the **src/test/java directory**, that the tester creates by entering the following tags:
 
 **@RunWith(CucumberWithSerenity.class)** - informs the program of which version of cucumber to use.
  
@@ -29,7 +29,7 @@ Each step can be linked by cucumber tags (given, when, then), to a step definiti
 
 ![](https://github.com/ChrisMell/OEL-wiki/blob/main/images/execution/execution3.png)
 
-The feature files can be found in the src/test/resources/features directory of the project. They are also further organized into folders by iteration.
+The feature files can be found in the **src/test/resources/features** directory of the project. They are also further organized into folders by iteration.
 
 ### Creating a Feature
 1. Right-click the folder, within the features directory mentioned above, and select new file.
