@@ -3,16 +3,16 @@ In order to successfully execute tests, several classes and files must be create
 The following sections describes each component in the abovementioned arrangement, and how they connect with each other to facilitate a successful test execution.
  
 ### Test Runner Setup 
-Test runners are java unit test classes that are found in the src/test/java directory.
+Test runners are java unit test classes that connect other requisite components of the test framework together to execute the test. 
  
 ![Test runner and directory location](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution11.png)
 
-They contain an empty class with the two following tags:
+They are simple classes, located in the src/test/java directory, that the tester creates by entering the following tags:
 
 **@RunWith(CucumberWithSerenity.class)** - informs the program of which version of cucumber to use.
  
 **@CucumberOptions()** - contains the following information: 
-* **tags** - prefixed by the '@' symbol, these pieces of text correspond to the same text, located above features and scenarios, in the feature file, that specify which test the test runner will run.
+* **tags** - These pieces of text correspond to features and scenarios, in the feature file, that the test runner is specified to run.
 * **plugins** - any plugins used in the framework
 * **gluecode** - points to the folders within the project directory that contain the step definitions, used in the target test.
 * **feature** - points to the folders within the project directory that contain the feature files, used in the target test. 
