@@ -65,3 +65,19 @@ In the src/test/java directory, create a new package if one is needed.
 
 ## Adding a New Step Definition
 Let's say you have a Gherkin step that says `Given user selects option buy` where _user_ is the name of the actor and _buy_ is a parameter you want to pass to the function. You can create a new step definition by hovering the mouse over the step and clicking on _Create step definition_ on the popup. From here, you can either create a new Java class file or add the step definition to a preexisting file.
+
+![Create Step Definition](https://github.com/ChrisMell/OEL-wiki/blob/main/images/featurefiles/create_step_definition.png)
+
+You should see a new Cucumber tag and Java function that looks like this.
+
+![New Step Definition](https://github.com/ChrisMell/OEL-wiki/blob/main/images/featurefiles/new_step_definition.png)
+
+Next, you need to modify the Cucumber tag to look for parameters and pass them to the function. Replace the word _user_ with `{actor}` and the word _buy_ with `{word}`. You'll also need to add the parameters to the function as well. As a convention, all functions should at least have an actor parameter even if it's not used in the Java code. You can optionally change the function name at this point.
+
+Your Cucumber tag and Java function should look something like this.
+```
+@Given("{actor} selects option {word}")
+public void selectsOption(Actor actor, String option) {
+}
+```
+At this point, you can begin working on adding the Java code to perform the step.
