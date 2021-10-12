@@ -35,7 +35,7 @@ Settings” --> Confirm elevation with credentials (if required) --> Click “En
         - JAVA_HOME: <path to your JDK folder containing bin> - e.g C:\Program Files\Java\jdk-11.0.10 
         - CLASSPATH: %JAVA_HOME%\lib\tools.jar (as is) 
 1.	[IntelliJ Installation](https://www.jetbrains.com/idea/download/) - This is the recommended IDE for creating and maintaining the framework. IntelliJ has built in components for performing Git operations, creating run/debug configurations, and executing Maven goals.
-1.	Downloading the repository - Go to [this link](https://github.com/DELFlorida/oelTAF) and perform a 'git clone' to copy the repository to your local machine. This can be done from the web page or in IntelliJ.
+1.	Downloading the repository - Go to [this link](https://github.com/DELFlorida/oelTAF) and perform a 'git clone' to copy the repository to your local machine. This can be done from the web page or in IntelliJ. ----> Link to Donovan's how to
  
 ## Framework Components - Main
 
