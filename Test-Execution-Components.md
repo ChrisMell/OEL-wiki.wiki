@@ -40,7 +40,7 @@ The feature files can be found in the **src/test/resources/features** directory 
 For information on how to create a feature file, please refer to the section entitled: [Create a Feature File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions#creating-a-feature-file).
 
 ### Test Step Definitions
-
+If the test step in the feature file is the body, the Test Step Definition, found in a separate class, is the  
 
 
 
