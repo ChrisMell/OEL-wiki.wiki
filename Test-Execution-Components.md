@@ -1,13 +1,13 @@
 ## Execution Components
 In order to successfully execute tests, several classes and files must be created, properly placed, and correctly linked to each other.
-The following sections describes each component in the abovementioned arrangement, and how they connect with each other to facilitate a successful test execution.
+The following sections describe each component in the abovementioned arrangement, and how they connect with each other to facilitate a successful test execution.
 
 ### Features 
 The feature files contain the scenarios written in Gherkin (plain English), that contain the steps of the automated tests. 
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution2.png)
 
-Each step can be linked by cucumber tags (given, when, then), to a step definition method, which can be found in one of the packages described in the [Framework Components - Test](https://github.com/ChrisMell/OEL-wiki/wiki/Framework#framework-components---test) section of this document. 
+Each step can be linked by Cucumber tags (given, when, then), to a step definition method, which can be found in one of the packages described in the [Framework Components - Test](https://github.com/ChrisMell/OEL-wiki/wiki/Framework#framework-components---test) section of this document. 
 
 ![](https://github.com/ChrisMell/OEL-wiki/blob/main/images/execution/execution3.png)
 
@@ -22,12 +22,12 @@ Whereas the test step in the feature indicates in plain English, the tasks expec
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution4.png)
 
-Once the step in the feature file is syntactically matched with the tag above the step definition's method signature, in the step definition file, the code within the step definition will execute, during runtime.
+Once the step in the feature file is syntactically matched with the Cucumber tag above the step definition's method signature, in the step definition file, the code within the step definition will execute, during runtime.
 
 Please refer to the [Create a Step Definition File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions#creating-a-step-definition-file) section, for information on how to create such step definitions.
 
 ### Tags and Test Runners 
-Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the gherkin and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
+Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the Gherkin (plain English/business language), and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
 
 In this framework, each feature file can be grouped in only one iteration. Therefore, every feature is given a tag for the iteration that it was developed in that applies to the whole feature. Iteration 1 features all have the tag ‘@i1’ above the feature keyword.
 
