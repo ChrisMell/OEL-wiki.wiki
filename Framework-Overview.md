@@ -1,5 +1,3 @@
-## Introduction
-
 The following section provides a high level overview of the DEL Test Automation Framework, Serenity BDD and the underlying packages that constitute the framework
 
 ### DEL Test Automation Framework (DELTAF)
