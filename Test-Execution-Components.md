@@ -74,7 +74,17 @@ This project uses the following properties:
 | Fluentwait| 10000 |  Fluent Waits make Serenity wait for an element that is already present on the page to become visible or enabled, before interacting with it. |
 | serenity.step.delay | 50 | Time to wait for before executing steps |
 | _Screen Properties_ |  | |
-| Take.screenshots | Refer usage column for information |  |
+| Take.screenshots | Refer usage column for information | Set this property to have more finer control on how screenshots are taken, default is serenity.take.screenshots=BEFORE_AND_AFTER_EACH_STEP This property can take the following values:
+
+FOR_EACH_ACTION: Saves a screenshot at every web element action (like click(), typeAndEnter(), type(), typeAndTab() etc.).
+
+BEFORE_AND_AFTER_EACH_STEP: Saves a screenshot before and after every step.
+
+AFTER_EACH_STEP: Saves a screenshot after every step
+
+FOR_FAILURES: Saves screenshots only for failing steps.
+
+DISABLED: Doesn’t save screenshots for any steps. |
 | Browser.maximized | True | Opens browser in maximized mode |
 
 The user can open the file, and manually change the values of these properties in order to affect the way that the framework handles different types of circumstances that may arise, during execution. Such issues may include delayed loading times, download pop up boxes that impede test progress, or the overall reaction time of the application, as the test traverses it, through its transitions from one step to another.
