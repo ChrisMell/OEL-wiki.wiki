@@ -37,24 +37,7 @@ Each step can be linked by cucumber tags (given, when, then), to a step definiti
 
 The feature files can be found in the **src/test/resources/features** directory of the project. They are also further organized into folders by iteration.
 
-### Creating a Feature
-1. Right-click the folder, within the features directory mentioned above, and select new file.
-
-2. Give the file a name, and be sure to enter the '.feature' extension at the end of it, so that Serenity/Selenium will recognize it as a feature file.
-
-3. Enter a tag name at the top of the newly-created file, beginning with the @ symbol, to be referenced by the Test Runner later, when the test is executed.
-
-4. On the line below the tag name, Enter the feature name.
-
-5. The following step is optional: you may create a background, which consists of steps that will run before the steps listed in the Scenario; conversely, you may leave the background out of the feature file, and the steps in the Scenario alone will run, without consequence.
-
-6. Create a scenario, with a tag name to be referenced by the test runner, again.
- 
-7. write out the steps intended to be performed during the test execution.
-
-note: 
-* Each Gherkin step, written within the Scenario or background must be prefixed by a Gherkin step tag (which is not the same as a Test Runner tag): 'given,' 'when,' 'then.'
-* Each test step must match a step definition method located in the step definition file (to be shown in the next section).
+For information on how to create a feature file, please refer to the section entitled: [Create a Feature File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions#creating-a-feature-file).
 
 ### Test Step Definitions
 
