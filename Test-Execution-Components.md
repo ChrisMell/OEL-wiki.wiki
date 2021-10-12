@@ -24,7 +24,7 @@ Whereas the test step in the feature indicates in plain English, the tasks expec
 
 Once the step in the feature file is syntactically matched with the tag above the step definition's method signature, in the step definition file, the code within the step definition will execute, during runtime.
 
-Please refer to the Create a Step Definition section, for information on how to create such step definitions.
+Please refer to the [Create a Step Definition File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions#creating-a-step-definition-file) section, for information on how to create such step definitions.
 
 ### Tags and Test Runners 
 Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the gherkin and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
