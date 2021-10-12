@@ -69,6 +69,7 @@ This project uses the following properties:
 | | _Webdriver Properties_ | |
 | webdriver.driver | |
 | webdriver.autodownload | | 
+| | _Timeout Properties (milliseconds)_ | |
 | serenity.step.delay | |
 
 The user can open the file, and manually change the values of these properties in order to affect the way that the framework handles different types of circumstances that may arise, during execution. Such issues may include delayed loading times, download pop up boxes that impede test progress, or the overall reaction time of the application, as the test traverses it, through its transitions from one step to another.
