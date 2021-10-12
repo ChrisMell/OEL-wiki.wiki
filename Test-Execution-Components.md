@@ -64,7 +64,7 @@ Serenity.properties is a file in the **src/test/resources** directory containing
 
 This project uses the following properties:
 
-| Property | Value | Usage |
+| Property | Usage |
 | Webdriver Properties | |
 | ----------- | ---------------- |
 | webdriver.driver | |
