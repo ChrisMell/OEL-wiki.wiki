@@ -94,19 +94,21 @@ Use this library to click on elements which are clickable such as buttons and dr
 ```
 Click.on(PackageObjects.PAGEOBJECT_TARGET_VARIABLE)
 ```
+More information on clicking can be found [here](https://serenity-bdd.github.io/theserenitybook/latest/screenplay-selenium-tasks.html#_clicking_on_an_element).
 
 #### Enter
 Use this library to type a value into a text field. A general example looks like this
 ```
 Enter.theValue("Text").into(PackageObjects.PAGEOBJECT_TARGET_VARIABLE)
 ```
+More information on entering text can be found [here](https://serenity-bdd.github.io/theserenitybook/latest/screenplay-selenium-tasks.html#_typing_values_into_fields).
 
 #### SelectFromOptions
 Use this to open a dropdown menu and make a selection.
 ```
 SelectFromOptions.byVisibleText("Text").from(PackageObjects.PAGEOBJECT_TARGET_VARIABLE)
 ```
-Note that dropdowns can be be tricky.
+Note that dropdowns can be be tricky. More information on working with dropdowns can be found [here](https://serenity-bdd.github.io/theserenitybook/latest/screenplay-selenium-tasks.html#_working_with_dropdowns).
 
 #### Ensure
 Use this to perform fluent assertions whenever a particular value needs to be verified.
