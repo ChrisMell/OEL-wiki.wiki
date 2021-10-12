@@ -81,6 +81,9 @@ This project uses the following properties:
 |  |  | FOR_FAILURES: Saves screenshots only for failing steps. |
 |  |  | DISABLED: Doesn’t save screenshots for any steps. |
 | Browser.maximized | True | Opens browser in maximized mode |
+| _Browser Properties_ |  | |
+| Chrome.switches | Refer usage column for info | Different preferences Chrome needs to be launched with |
+| Firefox.preferences | Refer usage column for info | Used specifically in this implementation to supress popup windows in Firefox, on clicking Download links for docx and xlsx files |
 
 The user can open the file, and manually change the values of these properties in order to affect the way that the framework handles different types of circumstances that may arise, during execution. Such issues may include delayed loading times, download pop up boxes that impede test progress, or the overall reaction time of the application, as the test traverses it, through its transitions from one step to another.
 
