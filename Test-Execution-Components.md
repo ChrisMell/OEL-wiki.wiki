@@ -66,12 +66,12 @@ This project uses the following properties:
 
 | Property | Value | Usage |
 | ----------- | -------- | ---------------- |
-| | _Webdriver Properties_ | |
+| _Webdriver Properties_ |  | |
 | webdriver.driver | Firefox, chrome or edge | Determine the browser the tests need to be executed on |
 | webdriver.autodownload | True | Prevents the download popup when performing download actions | 
-| | _Timeout Properties (milliseconds)_ | |
-| Timeouts.implicitlywait | 10000 |  |
-| Fluentwait| 10000 |  |
+| _Timeout Properties (milliseconds)_ |  | |
+| Timeouts.implicitlywait | 10000 | Implicit Waits are used to ensure that Serenity does not fail a test if a web element is not immediately present on the page when you first try to use it |
+| Fluentwait| 10000 |  Fluent Waits make Serenity wait for an element that is already present on the page to become visible or enabled, before interacting with it. |
 | serenity.step.delay | 50 | Implicit Waits are used to ensure that Serenity does not fail a test if a web element is not immediately present on the page when you first try to use it |
 
 The user can open the file, and manually change the values of these properties in order to affect the way that the framework handles different types of circumstances that may arise, during execution. Such issues may include delayed loading times, download pop up boxes that impede test progress, or the overall reaction time of the application, as the test traverses it, through its transitions from one step to another.
