@@ -73,6 +73,9 @@ This project uses the following properties:
 | Timeouts.implicitlywait | 10000 | Implicit Waits are used to ensure that Serenity does not fail a test if a web element is not immediately present on the page when you first try to use it |
 | Fluentwait| 10000 |  Fluent Waits make Serenity wait for an element that is already present on the page to become visible or enabled, before interacting with it. |
 | serenity.step.delay | 50 | Time to wait for before executing steps |
+| _Screen Properties_ |  | |
+| Take.screenshots |  |  |
+|
 
 The user can open the file, and manually change the values of these properties in order to affect the way that the framework handles different types of circumstances that may arise, during execution. Such issues may include delayed loading times, download pop up boxes that impede test progress, or the overall reaction time of the application, as the test traverses it, through its transitions from one step to another.
 
