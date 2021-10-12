@@ -66,7 +66,7 @@ This project uses the following properties:
 
 | Property | Value | Usage |
 | ----------- | -------- | ---------------- |
-| | Webdriver Properties | |
+| | _Webdriver Properties_ | |
 | webdriver.driver | |
 | webdriver.autodownload | | 
 | serenity.step.delay | |
