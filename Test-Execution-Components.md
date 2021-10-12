@@ -70,7 +70,7 @@ This project uses the following properties:
 | webdriver.autodownload | | 
 | serenity.step.delay | |
 
-The user can manually change the values of these properties in order to change how the framework behaves during execution.
+The user can open the file, and manually change the values of these properties in order to affect the way that the framework handles different types of circumstances that may arise, during execution. Such issues may include delayed loading times, download pop up boxes that impede test progress, or the overall reaction time of the application, as the test traverses it, through its transitions from one step to another.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution5.png)
 
