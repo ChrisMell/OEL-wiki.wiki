@@ -75,15 +75,10 @@ This project uses the following properties:
 | serenity.step.delay | 50 | Time to wait for before executing steps |
 | _Screen Properties_ |  | |
 | Take.screenshots | Refer usage column for information | Set this property to have more finer control on how screenshots are taken, default is serenity.take.screenshots=BEFORE_AND_AFTER_EACH_STEP This property can take the following values:
-
 FOR_EACH_ACTION: Saves a screenshot at every web element action (like click(), typeAndEnter(), type(), typeAndTab() etc.).
-
 BEFORE_AND_AFTER_EACH_STEP: Saves a screenshot before and after every step.
-
 AFTER_EACH_STEP: Saves a screenshot after every step
-
 FOR_FAILURES: Saves screenshots only for failing steps.
-
 DISABLED: Doesn’t save screenshots for any steps. |
 | Browser.maximized | True | Opens browser in maximized mode |
 
