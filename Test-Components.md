@@ -26,7 +26,7 @@ Once the step in the feature file is syntactically matched with the Cucumber tag
 
 Please refer to the [Create a Step Definition File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions#creating-a-step-definition-file) section, for information on how to create such step definitions.
 
-### Tags and Test Runners 
+### Test Runners 
 Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the Gherkin (plain English/business language), and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
 
 In this framework, each feature file can be grouped in only one iteration. Therefore, every feature is given a tag for the iteration that it was developed in that applies to the whole feature. Iteration 1 features all have the tag ‘@i1’ above the feature keyword.
