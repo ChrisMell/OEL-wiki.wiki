@@ -20,6 +20,8 @@ If the test step in the feature file is a chassis, the corresponding test step d
 
 Whereas the test step in the feature indicates in plain English, the tasks expected to be performed, the test step definition contains the code that will perform those tasks within the environment. 
 
+![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution4.png)
+
 ### Tags and Test Runners 
 Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the gherkin and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
 
