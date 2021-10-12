@@ -3,7 +3,7 @@ In order to successfully execute tests, several classes and files must be create
 The following sections describes each component in the abovementioned arrangement, and how they connect with each other to facilitate a successful test execution.
 
 ### Features 
-The feature files contain the scenarios written in Gherkin that contain the steps of the automated tests. 
+The feature files contain the scenarios written in Gherkin (plain English) that contain the steps of the automated tests. 
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution2.png)
 
