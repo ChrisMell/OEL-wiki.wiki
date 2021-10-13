@@ -13,7 +13,7 @@ Each step can be linked by Cucumber tags (given, when, then), to a step definiti
 
 The feature files can be found in the **src/test/resources/features** directory of the project. They are also further organized into folders by iteration.
 
-For information on how to create a feature file, please refer to the section entitled: [Create a Feature File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions#creating-a-feature-file).
+For information on how to create a feature file, please refer to the section entitled: [Create a Feature File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files-and-Scenarios).
 
 ### Test Step Definitions
 If the test step in the feature file is a chassis, the corresponding test step definition, found in a separate class, is the steering column, braking system, and internal wiring.
