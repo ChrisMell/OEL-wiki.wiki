@@ -15,7 +15,11 @@ The methods and their functions are listed below
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel2.png)
 
 ## Using writeToExcel
-After running a SQL query and storing the results in a result set, there are three main components to this process: Extract the results, create a map containing the data from the result set, and convert the map into an excel file that is saved to a specified location.
+After running a SQL query and storing the results in a result set, there are three main components to this process: 
+
+* Extract the results 
+* Create a map containing the data from the result set 
+* Convert the map into an excel file that is saved to a specified location
 
 ### Extract the results
 Upon successfully retrieving data from the database, the rows containing the values to work with are stored in a result set (ResultSet resultSet). You can then iterate over the rows contained in the result set by the use of the .next() method. 
