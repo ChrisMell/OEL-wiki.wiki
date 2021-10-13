@@ -45,7 +45,7 @@ After some time, the ‘Unlock Jenkins’ page should appear.
 
 
  
-5. Click ‘Continue’, then click ‘Select plugins to install’
+6. Click ‘Continue’, then click ‘Select plugins to install’
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins5.png)
 
@@ -53,7 +53,7 @@ After some time, the ‘Unlock Jenkins’ page should appear.
 
  
  
-6. Ensure the following plugins are installed:
+7. Ensure the following plugins are installed:
 	Pipeline,
 	GitHub Branch Source,
 Pipeline: GitHub Groovy Libraries,
@@ -64,25 +64,27 @@ LDAP,
 Email Extension,
 Serenity.
 
-7. Click ‘install’.
+8. Click ‘install’.
 Note: if any of the above plugins are not installed, search for them in the field at the top of the page,  click the checkbox next to them to select the plugin, and THEN click install.
 
-8. After installing the plugins, the user is taken to the next page, where the ‘First Admin User’ is created.
-Enter information of your choosing into the requisite fields, and click ‘save and continue’
+After installing the plugins, the user is taken to the next page, where the ‘First Admin User’ is created.
+
+9. Enter information of your choosing into the requisite fields, and click ‘save and continue’
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins7.png)
 
 
  
-The next page consists of the ‘Instance Configuration’ where the user may edit the Jenkins URL. 
+The next page consists of the ‘Instance Configuration’ where the user may edit the Jenkins URL.
+ 
 If running on a local machine, and port 8080 has no conflicts, the URL may be left at: http://localhost:8080. Otherwise, you can change the port in the url to one that suits your configuration.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins8.png)
 
  
-9. Click ‘Save and Finish.’
+10. Click ‘Save and Finish.’
 
-10. Now click on ‘Start using Jenkins’ to arrive at your Jenkins dashboard.
+11. Now click on ‘Start using Jenkins’ to arrive at your Jenkins dashboard.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins9.png)
 
@@ -91,7 +93,8 @@ If running on a local machine, and port 8080 has no conflicts, the URL may be le
  
  
 Note: this Jenkins dashboard and related pages will be accessible as long as the Jenkins instance (from the Jenkins.war file) continues to run. Upon stopping the instance, the Jenkins web app/dashboard will no longer be available. 
-To start the instance again: navigate to the location of the Jenkins.war file, in explorer, open CMD, and enter the following command: 
+To start the instance again: navigate to the location of the Jenkins.war file, in explorer, open CMD, and enter the following command:
+ 
 java -jar Jenkins.war
 
 ### Configuring Jenkins SSH Credentials
@@ -101,8 +104,9 @@ Please refer to the following resource:
 https://www.geeksforgeeks.org/jenkins-and-git-integration-using-ssh-key/
 
 ### Creating and Configuring a Jenkins Job
-1. Click on ‘New Item,’ in the side panel, to create a new Jenkins job. 
-Then select ‘Pipeline’ from the menu of item types and click ‘OK’ 
+1. Click on ‘New Item,’ in the side panel, to create a new Jenkins job.
+ 
+2. Select ‘Pipeline’ from the menu of item types and click ‘OK’ 
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins11.png)
 
@@ -112,10 +116,12 @@ The next page that appears should be the job configuration page
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins12.png) 
 
 
-2. Make the following changes:
+3. Make the following changes:
 Enter a description.
-Click checkbox for ‘GitHub project’, and enter the SSH url. 
-Note: you can obtain your SSH url from your Git repository webpage. Press the ‘Code’ button, and copy the url listed under the SSH tab.
+
+Click checkbox for ‘GitHub project’, and enter the SSH url.
+ 
+Note: you can obtain your SSH url from your Git repository webpage by pressing the ‘Code’ button, and copy the url listed under the SSH tab.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins13.png)
  
@@ -125,13 +131,16 @@ Back in the ‘Pipeline’ section, on the Jenkins job configuration page:
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins14.png)
  
  
-3. For the ‘Definition’ field, select ‘Pipeline script from SCM’
+4. For the ‘Definition’ field, select ‘Pipeline script from SCM’
  
 Note: this option will communicate to Jenkins your intention to use a Jenkins file, as your execution script, for your CI/CD pipeline (to be created later). 
 
-4. For the ‘SCM’ field, select ‘Git’
-Enter the SSH url, previously obtained from your Git repository page, into the ‘Repository URL’ field.
-Then select the credentials that you created, when you integrated Jenkins with git using a newly generated SSH key.
+5. For the ‘SCM’ field, select ‘Git’
+
+6. Enter the SSH url, previously obtained from your Git repository page, into the ‘Repository URL’ field.
+
+7. Select the credentials that you created, when you integrated Jenkins with git using a newly generated SSH key.
+
 Note: if no option for credentials is available, click the ‘Add’ button to create a set of credentials to use with the SSH Git url. Enter the following information: username (email associated with your SSH key), the private key generated by the ssh-keygen command (found in .ssh folder); no need to enter ‘ID’ or ‘passphrase.’ 
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins15.png)
@@ -140,7 +149,7 @@ Note: if no option for credentials is available, click the ‘Add’ button to c
  
  If no SSH key has been previously created, please refer to https://www.geeksforgeeks.org/jenkins-and-git-integration-using-ssh-key/ to generate an SSH key for use by Jenkins, in accessing your git repository. 
 
-5. Under the ‘Branches to build,’ in the ‘Branch Specifier’ field, enter the name of the Git repository branch from which to execute your tests. 
+8. Under the ‘Branches to build,’ in the ‘Branch Specifier’ field, enter the name of the Git repository branch from which to execute your tests. 
 Example:  */Maurice-i5-touchups
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins16.png)
@@ -149,11 +158,12 @@ Example:  */Maurice-i5-touchups
  
 Leave ‘Git executable’ and ‘Repository Browser’ as defaults.
 
-6. For the ‘Script Path’ field, enter the name of the Jenkins file that will contain the script that Jenkins will use to build its job and execute the test suites.
+9. For the ‘Script Path’ field, enter the name of the Jenkins file that will contain the script that Jenkins will use to build its job and execute the test suites.
 Example: Jenkinsfile
+
 Note: Entering only the name of the file will indicate that the Jenkins file is found at the root of your project directory. You may enter a path of your choosing, if you prefer to place the file at a different location, within the Project directory.
 
-Click ‘Save’ to create the Jenkins Job.
+10. Click ‘Save’ to create the Jenkins Job.
 Your Dashboard should now have a job listed in the main view port.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins17.png)
