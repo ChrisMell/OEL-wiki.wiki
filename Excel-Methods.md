@@ -36,7 +36,7 @@ To do this, place the captured values into object arrays, and use the .put() met
 
 ### Write to excel file
 After adding all rows of data (object arrays), to the map, the tester may now parse the map into the writeToExcel() method.
-Invoke the writeToExcel() method, parse the data map into, along with the name that you would like to give the file, and finally wrap it in a try-catch block to accommodate file-handling exceptions.
+Invoke the writeToExcel() method, parse the data map into it, along with the name that you would like to give the file, and finally wrap it in a try-catch block to accommodate file-handling exceptions.
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel5.png)
 
 When the three sections above are combined, the result is a test step definition that retrieves some values from the database, creates a map containing the data, and saves the data into an excel file, located in the place of the tester’s choosing:
