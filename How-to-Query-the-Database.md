@@ -175,9 +175,11 @@ Public void runsTheQueryWithoutParameters(Actor actor, String parameterValue) {}
 9. Add the parameters to the Query class builder in the execute query command method
 ```
 ResultSet resultSet = dbHelper.executeQueryCommand(new QueryStringQuery(dbHelper.getConnection(), parameterValue));
+
 ```
 
 Your step definition with parameters should look like this
+
 ```
 @And("{actor} runs the query with parameter {word}")
 Public void runsTheQueryWithoutParameters(Actor actor, String parameterValue) throws DatabaseConnectionException, SQLException {
@@ -188,4 +190,5 @@ Public void runsTheQueryWithoutParameters(Actor actor, String parameterValue) th
     logger.info("Value: " + variable);
     dbHelper.closeConnection();
 }
+
 ```
