@@ -111,12 +111,13 @@ https://www.geeksforgeeks.org/jenkins-and-git-integration-using-ssh-key/
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins11.png)
 
 
-The next page that appears should be the job configuration page 
+The next page that appears should be the job configuration page: 
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins12.png) 
 
 
 3. Make the following changes:
+
 Enter a description.
 
 Click checkbox for ‘GitHub project’, and enter the SSH url.
@@ -211,7 +212,8 @@ Your Jenkins file should then appear in the determined location (in this case, i
 Note: the build stage contains three maven goals, set to run the same test suite; each one in a different browser.
 
 3. Commit and Push the newly-created Jenkins file, to the remote branch (the same one specified in the ‘Branch Specifier’ field, when creating the Jenkins Job), in the Git repository.
-You can verify that the Jenkins file has been pushed by navigating to the branch page, and finding the file listed among the others, in the root of the branch repository, in Git. 
+
+note: You can verify that the Jenkins file has been pushed by navigating to the branch page, in Github, and finding the file listed among the others, in the root of the branch repository, in Git: 
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins20.png)
 
