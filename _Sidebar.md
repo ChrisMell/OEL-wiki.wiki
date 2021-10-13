@@ -3,6 +3,7 @@
 #### [Framework Overview](https://github.com/ChrisMell/OEL-wiki/wiki/Framework-Overview)
 #### [Test Components Overview](https://github.com/ChrisMell/OEL-wiki/wiki/Test-Components)
 ## Test Components
+#### [Properties and Results](https://github.com/ChrisMell/OEL-wiki/wiki/Properties-and-Results)
 ## Step-by-Step Guides
 #### [Creating feature files](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions)
 #### [How to Execute Tests](https://github.com/ChrisMell/OEL-wiki/wiki/Executing-Tests)
