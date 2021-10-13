@@ -5,8 +5,9 @@
 ## Test Components
 #### [Test Runners](https://github.com/ChrisMell/OEL-wiki/wiki/Test-Runners)
 #### [Properties and Results](https://github.com/ChrisMell/OEL-wiki/wiki/Properties-and-Results)
+#### [Feature File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions)
+#### [Step Definition](https://github.com/ChrisMell/OEL-wiki/wiki/Test-Runners)
 ## Step-by-Step Guides
-#### [Creating feature files](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions)
 #### [How to Execute Tests](https://github.com/ChrisMell/OEL-wiki/wiki/Executing-Tests)
 #### [Using Excel Methods](https://github.com/ChrisMell/OEL-wiki/wiki/Excel-Methods)
 ## Additional Information
