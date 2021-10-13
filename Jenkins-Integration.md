@@ -223,7 +223,7 @@ note: You can verify that the Jenkins file has been pushed by navigating to the 
 1. Ensure that the latest code has been pushed to the repository from which Jenkins will execute the tests.
 2. Log back into Jenkins and arrive at the dashboard.
 3. Hover over the Jenkins Job until a downward arrow appears on the right of it.
-4. Click the arrow to a reveal a dropdown menu.
+4. Click the arrow to reveal a dropdown menu.
 5. From the dropdown menu, select the ‘Build Now’ option.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins21.png)
