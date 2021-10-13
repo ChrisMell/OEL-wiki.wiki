@@ -37,7 +37,9 @@ Double-click Jenkins.msi to begin the installation; chose your directory locatio
 4. Click ‘Finish’ in the Jenkins installer, and it will automatically launch your browser at the address: localhost:8080. 
 note: the page may not appear to load at first, but after some minutes, the Jenkins setup page should present the message: “Please wait while Jenkins is getting ready to work…”
 
-After some time, the ‘Unlock Jenkins’ page should appear. Enter the Administrator password, found at the path on your PC, indicated on this page (example: “F:\Program Failes\Jenkins\secrets\initialAdminPassword”). 
+After some time, the ‘Unlock Jenkins’ page should appear. 
+
+5. Enter the Administrator password, found at the path on your PC, indicated on this page (example: “F:\Program Failes\Jenkins\secrets\initialAdminPassword”). 
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins4.png)
 
