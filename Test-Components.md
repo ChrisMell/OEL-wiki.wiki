@@ -24,4 +24,4 @@ Whereas the test step in the feature indicates in plain English, the tasks expec
 
 Once the step in the feature file is syntactically matched with the Cucumber tag above the step definition's method signature, in the step definition file, the code within the step definition will execute, during runtime.
 
-Please refer to the [Create a Step Definition File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions#creating-a-step-definition-file) section, for information on how to create such step definitions.
+Please refer to the [Create a Step Definition File](https://github.com/ChrisMell/OEL-wiki/wiki/Create-a-Step-Definition-File) section, for information on how to create such step definitions.
