@@ -34,7 +34,8 @@ Double-click Jenkins.msi to begin the installation; chose your directory locatio
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins3.png)
 
  
-4. Click ‘Finish’ in the Jenkins installer, and it will automatically launch your browser at the address: localhost:8080. 
+4. Click ‘Finish’ in the Jenkins installer, and it will automatically launch your browser at the address: localhost:8080.
+ 
 note: the page may not appear to load at first, but after some minutes, the Jenkins setup page should present the message: “Please wait while Jenkins is getting ready to work…”
 
 After some time, the ‘Unlock Jenkins’ page should appear. 
