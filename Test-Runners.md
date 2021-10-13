@@ -1,5 +1,5 @@
 ### Test Runners and Their Configuration 
-Test runners are java unit test classes that connect other requisite components of the test framework together to execute the test. 
+Test runners are java unit test classes that connect other requisite components of the test framework together, to execute the test. 
  
 ![Test runner and directory location](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution11.png)
 
