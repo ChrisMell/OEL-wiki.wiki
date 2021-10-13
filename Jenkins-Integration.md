@@ -229,8 +229,8 @@ note: You can verify that the Jenkins file has been pushed by navigating to the 
 
 
 
-Upon initiating the build, the Jenkins job will pull all of the code from the Git repository that you have configured it to use, create a workspace of its own, and then execute the maven goals specified in the Jenkins file.
-Once complete, the job should issue a report, and indicate its status in the dashboard.
+Upon initiating the build, the Jenkins job will pull all of the code from the Git repository that you have configured it to use, create a workspace of its own, and then execute the maven goals specified in the Jenkins file. Once complete, the job should issue a report, and indicate its status in the dashboard.
+
 You can view the job’s progress in real time, by hovering over the running job, in the bottom left of the Jenkins page, and selecting from the dropdown that appears, the ‘Console Output’ option.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins22.png)
