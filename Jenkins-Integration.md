@@ -1,3 +1,7 @@
+### Jenkins for CI/CD
+Jenkins is a build automation tool that is used for continuous integration and continuous development. The tool's features are highly sought after, as a wealth of available plugins and features allow the Tester to customize their Jenkins pipeline, and tailor their build automation tool to meet the needs of their project. With the appropriate configuration, Jenkins enables Testers to perform regression testing, schedule nightly runs, maintain the integrity of the code, and integrate their work into a singular development pipeline. 
+ 
+
 ### Pre-requisites
 
 Java 11 SDK installed
