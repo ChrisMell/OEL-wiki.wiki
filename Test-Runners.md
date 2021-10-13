@@ -1,10 +1,4 @@
-### Test Runners 
-Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the Gherkin (plain English/business language), and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
-
-In this framework, each feature file can be grouped in only one iteration. Therefore, every feature is given a tag for the iteration that it was developed in that applies to the whole feature. Iteration 1 features all have the tag ‘@i1’ above the feature keyword.
-
- 
-### Test Runner Setup 
+### The Test Runner 
 Test runners are java unit test classes that connect other requisite components of the test framework together to execute the test. 
  
 ![Test runner and directory location](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution11.png)
@@ -20,3 +14,9 @@ They are simple classes, located in the **src/test/java** directory, that the te
 * **feature** - points to the folders within the project directory that contain the feature files, used in the target test. 
 
 There is a test runner for each iteration, the only difference in the files being the tags used. For example, the iteration 1 test runner uses the tag ‘@i1’.
+
+
+### More On Tags 
+Cucumber supports the use of tags to control which scenarios or feature files get run during an execution and which get ignored. Tags are located before the feature or scenario keywords in the Gherkin (plain English/business language), and are indicated by the @ symbol before them, such as ‘@i1’ for example. Tags can be applied to both the entire feature and/or individual scenarios.
+
+In this framework, each feature file can be grouped in only one iteration. Therefore, every feature is given a tag for the iteration that it was developed in that applies to the whole feature. Iteration 1 features all have the tag ‘@i1’ above the feature keyword.
