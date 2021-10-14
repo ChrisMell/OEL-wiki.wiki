@@ -185,6 +185,7 @@ Your Jenkins file should then appear in the determined location (in this case, i
  
 2. Open the file, and enter the following code:
 
+````
 `#!/usr/bin/env groovy`
 
 `pipeline {`
@@ -208,7 +209,7 @@ Your Jenkins file should then appear in the determined location (in this case, i
                   }
     }
 `}`
-
+````
 
 Note: the build stage contains three maven goals, set to run the same test suite; each one in a different browser.
 
