@@ -59,5 +59,6 @@ As a result, this method is normally used in conjunction with other data handlin
 An example of this implementation is seen in the addElementTableDataToExcel() method, found in the CommonDataHandlerMethods class, which updates the file with additional columns and rows of data, taken from a table in the web-app ui.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel7.png)
+(The screen capture above shows the updateExcel() method being used within another method, and that that other method's name is 'addElementTableDataToExcel()')
 
 
