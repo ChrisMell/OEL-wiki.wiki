@@ -31,7 +31,7 @@ public static String QUERY_STRING = "This is your sql query without parameters. 
 
 ## Execute Query Class
 
-1. Create a Java class for executing the query. To maintain naming conventions, give it a name in the form {QueryName}Query.java. The class needs three things to function; a Connection global variable, a constructor, and an overridden execute method that contains the PreparedStatement and returns a ResultSet. You can copy and paste the following code after the package name to handle all three of these requirements
+1. Create a Java class for executing the query. To maintain naming conventions, give it a name in the form {QueryName}Query.java. The class needs three things to function a Connection global variable, a constructor, and an overridden execute method that contains the PreparedStatement and returns a ResultSet. You can copy and paste the following code after the package name to handle all three of these requirements.
 
 ```
 import database.QueryOperation;
@@ -61,7 +61,6 @@ public class QueryStringQuery implements QueryOperation {
         return null;
     }
 }
-
 ```
 
 ### OPTIONAL: Handling Parameters
@@ -82,9 +81,9 @@ public QueryStringQuery(Connection connection, String parameterValue) {
 statement.setString(1, parameterValue);
 ```
 The full class should look like this
+
 ```
 import database.QueryOperation;
-
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -153,7 +152,7 @@ private static final Logger logger = (Logger) LoggerFactory.getLogger(ExampleSte
 dbHelper.closeConnection();
 ```
 
-Your step definition without parameters should look like this
+8. Your step definition without parameters should look like this
 ```
 @And("{actor} runs the query without parameters")
 public void runsTheQueryWithoutParameters(Actor actor) throws DatabaseConnectionException, SQLException {
@@ -168,18 +167,21 @@ public void runsTheQueryWithoutParameters(Actor actor) throws DatabaseConnection
 
 ### OPTIONAL: Handling Parameters
 
-8. Add whatever parameters you need to the cucumber tag and the function signature.
+9. Add whatever parameters you need to the cucumber tag and the function signature.
+
 ```
 @And("{actor} runs the query with parameter {word}")
 Public void runsTheQueryWithoutParameters(Actor actor, String parameterValue) {}
+
 ```
-9. Add the parameters to the Query class builder in the execute query command method
+10. Add the parameters to the Query class builder in the execute query command method
+
 ```
 ResultSet resultSet = dbHelper.executeQueryCommand(new QueryStringQuery(dbHelper.getConnection(), parameterValue));
 
 ```
 
-Your step definition with parameters should look like this
+11. Your step definition with parameters should look like this
 
 ```
 @And("{actor} runs the query with parameter {word}")
