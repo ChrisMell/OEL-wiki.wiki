@@ -24,31 +24,31 @@ After you make this change, IntelliJ should automatically highlight the paramete
 
 At this point, you can begin working on adding the Java code to perform the step. The next section will provide action steps unique to Serenity that you are likely to use.
 
-### Common Serenity Action Steps
+## Common Serenity Action Steps
 This page has common tools included in Serenity libraries which will be useful for automating the test cases. More information on these tools can be found on the [Serenity BDD Book](https://serenity-bdd.github.io/theserenitybook/latest/screenplay-selenium-tasks.html).
 
-#### Click
+### Click
 Use this library to click on elements which are clickable such as buttons and dropdowns.
 ```
 Click.on(PackageObjects.PAGEOBJECT_TARGET_VARIABLE)
 ```
 More information on clicking can be found [here](https://serenity-bdd.github.io/theserenitybook/latest/screenplay-selenium-tasks.html#_clicking_on_an_element).
 
-#### Enter
+### Enter
 Use this library to type a value into a text field. A general example looks like this
 ```
 Enter.theValue("Text").into(PackageObjects.PAGEOBJECT_TARGET_VARIABLE)
 ```
 More information on entering text can be found [here](https://serenity-bdd.github.io/theserenitybook/latest/screenplay-selenium-tasks.html#_typing_values_into_fields).
 
-#### SelectFromOptions
+### SelectFromOptions
 Use this to open a dropdown menu and make a selection.
 ```
 SelectFromOptions.byVisibleText("Text").from(PackageObjects.PAGEOBJECT_TARGET_VARIABLE)
 ```
 Note that dropdowns can be be tricky. More information on working with dropdowns can be found [here](https://serenity-bdd.github.io/theserenitybook/latest/screenplay-selenium-tasks.html#_working_with_dropdowns).
 
-#### Ensure
+### Ensure
 Use this to perform fluent assertions whenever a particular value needs to be verified.
 ```
 Ensure.that(PackageObjects.PAGEOBJECT_TARGET_VARIABLE).isDisplayed()
@@ -56,7 +56,7 @@ Ensure.that(PackageObjects.PAGEOBJECT_TARGET_VARIABLE).isDisplayed()
 You will need to include `import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.*;` so the isDisplayed() method works.
 More methods for Serenity ensure can be found [here](https://serenity-bdd.github.io/theserenitybook/latest/serenity-screenplay-ensure.html).
 
-#### WaitUntil
+### WaitUntil
 Use this to add an implicit wait for when you want the test execution to wait for a certain property to be true.
 ```
 WaitUntil.the(PackageObjects.PAGEOBJECT_TARGET_VARIABLE, isClickable())
