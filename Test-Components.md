@@ -10,7 +10,7 @@ The feature files contain the scenarios written in Gherkin (plain English), that
 
 Each step can be linked by Cucumber tags (given, when, then), to a step definition method, which can be found in one of the packages described in the [Framework Components - Test](https://github.com/ChrisMell/OEL-wiki/wiki/Framework-Overview#framework-components---test) section of this document. 
 
-![](https://github.com/ChrisMell/OEL-wiki/blob/main/images/execution/execution3.png)
+![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution3.png)
 
 The feature files can be found in the **src/test/resources/features** directory of the project. They are also further organized into folders by iteration.
 
