@@ -17,7 +17,7 @@ The feature files can be found in the **src/test/resources/features** directory 
 For information on how to create a feature file, please refer to the section entitled: [Create a Feature File](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files-and-Scenarios).
 
 ### Test Step Definitions
-If the test step in the feature file is a chassis, the corresponding test step definition, found in a separate class, is the steering column, braking system, and internal wiring.
+If the test step in the feature file is the chassis, the corresponding test step definition, found in a separate class, is the steering column, braking system, and internal wiring.
 
 Whereas the test step in the feature indicates in plain English, the tasks expected to be performed, the test step definition contains the code that will perform those tasks within the environment. 
 
