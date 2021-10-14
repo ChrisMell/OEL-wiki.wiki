@@ -102,6 +102,9 @@ IntelliJ makes it simple to get a working step that is auto-generated from the f
 4. If you do not see your step definition file, you may have to rebuild your project. On the top menu of the application, click on Build -> Rebuild Project
 5. After clicking on your step definition file, you will see a new step definition generated automatically. The step from the feature file and the step definition java code are now linked
 
+![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/EndToEnd/ee6.png)
+(Displayed above is the newly created step definition, within the specified 'DemoStepDefinition.java' file)
+
 ### Performing a Log In 
 
 Now that we have written our first step, we need to write the java code that performs specific actions in the browser. This is where Serenity BDD comes in. Serenity BDD has many pre-defined action classes that make it simple to interact with the browser. The next steps will create the code necessary to access and log on to the coalition web portal.
