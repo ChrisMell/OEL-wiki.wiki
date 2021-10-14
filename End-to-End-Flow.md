@@ -55,7 +55,9 @@ To streamline development, a great first step is to create the necessary files t
 4. Create a demo.feature file in the location **src/test/resources/features** package. If you don't have a features package, create one at the location **src/test/resources**. Follow the same actions as in step 1 to create a new file, and name this file demo.feature. To keep features files organized, it is helpful to create sub-packages to hold files that pertain to a particular application or web portal. For an example of this, refer to the image below.
 5. Create a DemoObjects java class by following the same actions in step 1. Place this file in the demo package
 
-Now all files should be created. For more detailed overviews of these components, refer to the prerequisite knowledge section above.
+![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/EndToEnd/ee.png)
+
+Now all files should be created, and your directory should look similar to the one seen in the above image. For more detailed overviews of these components, refer to the prerequisite knowledge section above.
 
 ### Defining Your Objects with Serenity Target
 
