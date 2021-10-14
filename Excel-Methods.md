@@ -11,7 +11,7 @@ The methods and their functions are listed below
 
 **readFromExcel** – given a file name, this method will locate the file at the remote location, configured in the output.properties file, and return the file’s data, in the form of a tree map.
  
-**readFromExcelAtPath** – Functionality is the same as readFromExcel, except that it takes as a parameter, the location of the file to read.
+**readFromExcelAtPath** – Functionality is the same as readFromExcel, except that it takes as an additional parameter, a location of the file to read that the tester specifies.
 
 **updateExcel** – given a map containing the data, this method will take as its second parameter, the file name, and overwrite the existing file, with the new data.
  
