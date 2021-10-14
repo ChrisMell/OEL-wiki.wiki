@@ -65,9 +65,11 @@ Before writing steps, it will be helpful to define the web elements that we need
 
 1. Manually navigate to the web page you are trying to automate. In this case, we are visiting the coalition portal. Using the Chrome or Edge browser is recommended.
 2. On the log in page of the coalition portal, right-click on the username textbox
-3. In the context menu, click on 'Inspect'. The developer tools window will open and automatically highlight the web element that you right-clicked on. 
+3. In the context menu, click on 'Inspect'. The developer tools window will open and automatically highlight the web element that you right-clicked on.
+![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/EndToEnd/ee2.png) 
 4. Right-click on the web element tag in the developer tools window
 5. Click on Copy -> Copy XPath. The XPath locator is now copied to your machine's clipboard, and you can paste it anywhere using ctrl-v.
+![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/EndToEnd/ee3.png)
 6. In IntelliJ, navigate to your DemoObjects java class and paste in the code below. The XPath you retrieved from the web browser in steps 2 - 5 will be used in the 'locatedBy("")' method demonstrated below. 
 ```
 public static Target USERNAME_FIELD = Target.the("username")
