@@ -3,7 +3,7 @@
 The ExcelMethods class contains a series of methods that handle basic data operations with excel workbooks.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel1.png)
-(Seen in the main view port is a portion of the ExcelMethods class)
+(Seen in the main view port, is a portion of the ExcelMethods class)
 
 The methods and their functions are listed below
 
