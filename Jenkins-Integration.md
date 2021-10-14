@@ -185,12 +185,12 @@ Your Jenkins file should then appear in the determined location (in this case, i
  
 2. Open the file, and enter the following code:
 
-````
-`#!/usr/bin/env groovy`
+```
+#!/usr/bin/env groovy
 
-`pipeline {`
-    `agent any //{ docker 'maven:3.8.1-adoptopenjdk-11' } // <-- If a specific agent is desired, use this syntax.`
-    `stages {`
+pipeline {
+    agent any //{ docker 'maven:3.8.1-adoptopenjdk-11' } // <-- If a specific agent is desired, use this syntax.
+    stages {
 
          stage('Build') {
             steps {
@@ -208,8 +208,8 @@ Your Jenkins file should then appear in the determined location (in this case, i
                    }
                   }
     }
-`}`
-````
+}
+```
 
 Note: the build stage contains three maven goals, set to run the same test suite; each one in a different browser.
 
