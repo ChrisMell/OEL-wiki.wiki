@@ -6,7 +6,7 @@ The following sections describe each component in the abovementioned arrangement
 The feature files contain the scenarios written in Gherkin (plain English), that contain the steps of the automated tests. 
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/execution/execution2.png)
-(shown above is feature file for test case 53456)
+(shown above is feature file containing the 'folder-setup' scenario)
 
 Each step can be linked by Cucumber tags (given, when, then), to a step definition method, which can be found in one of the packages described in the [Framework Components - Test](https://github.com/ChrisMell/OEL-wiki/wiki/Framework-Overview#framework-components---test) section of this document. 
 
