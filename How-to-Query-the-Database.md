@@ -32,9 +32,9 @@ public static String QUERY_STRING = "This is your sql query without parameters. 
 ## Execute Query Class
 
 1. Create a Java class for executing the query. To maintain naming conventions, give it a name in the form {QueryName}Query.java. The class needs three things to function; a Connection global variable, a constructor, and an overridden execute method that contains the PreparedStatement and returns a ResultSet. You can copy and paste the following code after the package name to handle all three of these requirements
+
 ```
 import database.QueryOperation;
-
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -61,6 +61,7 @@ public class QueryStringQuery implements QueryOperation {
         return null;
     }
 }
+
 ```
 
 ### OPTIONAL: Handling Parameters
