@@ -90,7 +90,7 @@ If running on a local machine, and port 8080 has no conflicts, the URL may be le
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins9.png)
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins10.png)
-
+(Seen above is the newly created Jenkins dashboard, with no jobs created.)
  
  
 Note: this Jenkins dashboard and related pages will be accessible as long as the Jenkins instance (from the Jenkins.war file) continues to run. Upon stopping the instance, the Jenkins web app/dashboard will no longer be available. 
