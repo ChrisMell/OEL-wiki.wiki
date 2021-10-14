@@ -95,6 +95,9 @@ IntelliJ makes it simple to get a working step that is auto-generated from the f
 
 1. Begin to write out your step in your feature file. You will notice that the IntelliJ editor recognizes that a step definition does not yet exist. Hovering your mouse cursor over the step will bring up an option that allows you to generate your java step definition
 2. Click on 'Create Step Definition'
+
+![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/EndToEnd/ee5.png)
+
 3. You should see another menu prompting you to choose a step definition file where you want to generate a new step definition. Choose DemoStepDefinitions
 4. If you do not see your step definition file, you may have to rebuild your project. On the top menu of the application, click on Build -> Rebuild Project
 5. After clicking on your step definition file, you will see a new step definition generated automatically. The step from the feature file and the step definition java code are now linked
