@@ -8,9 +8,9 @@ user=your username
 password=your password
 ```
 
-## Creating Java Classes
+# Creating Java Classes
 
-### Query Class
+## Query Class
 
 1. Create a Java class for storing queries as strings if your package doesn't have one already. To maintain naming conventions, give it a name in the form {PackageName}Queries.java. This example will use ExampleQueries.java.
 
@@ -20,7 +20,7 @@ public static String QUERY_STRING = "This is your sql query without parameters. 
                                     "You can concatenate the string to break it up just like a normal string;";
 ```
 
-#### OPTIONAL: Handling Parameters
+### OPTIONAL: Handling Parameters
 
 3. Indicate the variables in the query by adding question marks to where the parameters should be passed.
 ```
@@ -29,7 +29,7 @@ public static String QUERY_STRING = "This is your sql query without parameters. 
                                     "Pass a variable like this, field = ?;";
 ```
 
-### Execute Query Class
+## Execute Query Class
 
 1. Create a Java class for executing the query. To maintain naming conventions, give it a name in the form {QueryName}Query.java. The class needs three things to function; a Connection global variable, a constructor, and an overridden execute method that contains the PreparedStatement and returns a ResultSet. You can copy and paste the following code after the package name to handle all three of these requirements
 ```
@@ -63,7 +63,7 @@ public class QueryStringQuery implements QueryOperation {
 }
 ```
 
-#### OPTIONAL: Handling Parameters
+### OPTIONAL: Handling Parameters
 
 2. Add the parameters to the global variables as strings.
 ```
@@ -165,7 +165,7 @@ public void runsTheQueryWithoutParameters(Actor actor) throws DatabaseConnection
 }
 ```
 
-#### OPTIONAL: Handling Parameters
+### OPTIONAL: Handling Parameters
 
 8. Add whatever parameters you need to the cucumber tag and the function signature.
 ```
