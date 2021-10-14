@@ -14,6 +14,7 @@ The methods and their functions are listed below
 
 **updateExcel** – given a map containing the data, this method will take as its second parameter, the file name, and overwrite the existing file, with the new data. 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/excelMethods/excel2.png)
+(Presented above is an instance of the updateExcel method used within another method.)
 
 ## Using writeToExcel
 After running a SQL query and storing the results in a result set, there are three main components to this process: 
