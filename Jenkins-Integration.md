@@ -70,6 +70,20 @@ After some time, the ‘Unlock Jenkins’ page should appear.
 * Email Extension
 * Serenity plugin
 
+`* Pipeline`
+`* GitHub Branch Source`
+`* Pipeline: GitHub Groovy Libraries`
+`* Pipeline: Stage View`
+`* Publish Over SSH`
+`* SSH Agent plugin`
+`* SSH plugin`
+`* Git`
+`* SSH Slaves`
+`* Html Publisher`
+`* LDAP Plugin`
+`* Email Extension`
+`* Serenity plugin`
+
 8. Click ‘install’.
 **Note:** if any of the above plugins are not installed, search for them in the field at the top of the page,  click the checkbox next to them to select the plugin, and THEN click install.
 
