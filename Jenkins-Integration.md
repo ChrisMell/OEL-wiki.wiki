@@ -219,7 +219,7 @@ pipeline {
 
 3. Commit and Push the newly-created Jenkins file, to the remote branch (the same one specified in the ‘Branch Specifier’ field, when creating the Jenkins Job), in the Git repository.
 
-**note:** You can verify that the Jenkins file has been pushed by navigating to the branch page, in Github, and finding the file listed among the others, in the root of the branch repository, in Git: 
+**Note:** You can verify that the Jenkins file has been pushed by navigating to the branch page, in Github, and finding the file listed among the others, in the root of the branch repository, in Git: 
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins20.png)
 
