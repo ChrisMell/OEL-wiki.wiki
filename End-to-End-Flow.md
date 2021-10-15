@@ -42,7 +42,8 @@ Your code should open up, and after some time, you will be able to see your proj
 For your first test, we are going log in to one of the automation environments using specific credentials. Then we will validate that we have logged in successfully.
 
 ### Prerequisite Knowledge
-- [Creating feature files and step definitions](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files,-Scenarios,-and-Step-Definitions)
+- [Creating a Feature file](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files-and-Scenarios)
+- [Create a Step Definition File](https://github.com/ChrisMell/OEL-wiki/wiki/Create-a-Step-Definition-File)
 - [Executing tests](https://github.com/ChrisMell/OEL-wiki/wiki/Executing-Tests)
 - [Test Runners](https://github.com/ChrisMell/OEL-wiki/wiki/Test-Runners)
 
