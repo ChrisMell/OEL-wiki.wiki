@@ -124,11 +124,10 @@ The next page that appears should be the job configuration page:
 
 3. Make the following changes:
 
-Enter a description.
-
-Click checkbox for ‘GitHub project’, and enter the SSH url.
+  * Enter a description
+  * Click checkbox for ‘GitHub project’, and enter the SSH url
  
-Note: you can obtain your SSH url from your Git repository webpage by pressing the ‘Code’ button, and copying the url listed under the SSH tab.
+**Note:** you can obtain your SSH url from your Git repository webpage by pressing the ‘Code’ button, and copying the url listed under the SSH tab.
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/jenkinsImages/jenkins13.png)
  
