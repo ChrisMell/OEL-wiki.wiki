@@ -14,7 +14,7 @@ This project uses the following properties:
 | Property | Value | Usage |
 | ----------- | -------- | ---------------- |
 | _Webdriver Properties_ |  | |
-| webdriver.driver | Firefox, chrome or edge | Determine the browser the tests need to be executed on |
+| webdriver.driver | Firefox, chrome or edge | Determines the browser that the tests need to be executed on |
 | webdriver.autodownload | True | Prevents the download popup when performing download actions | 
 | _Timeout Properties (milliseconds)_ |  | |
 | Timeouts.implicitlywait | 10000 | Implicit Waits are used to ensure that Serenity does not fail a test if a web element is not immediately present on the page when you first try to use it |
