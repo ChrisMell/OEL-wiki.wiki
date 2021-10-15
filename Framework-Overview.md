@@ -55,7 +55,7 @@ The main directory of the project contains core framework code used for the fram
 ## Framework Components - Test 
 ### Overview
  
-The test directory of the project contains Java classes that have the page objects, steps for navigating the pages, and custom step definitions that can be referenced in the Gherkin.
+The test directory of the project contains Java classes that have the page objects, steps for navigating the pages, and custom step definitions that can be referenced from the Gherkin test steps, in the feature file.
 
 | Package | Description |
 | ----------- | ----------- |
