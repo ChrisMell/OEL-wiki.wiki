@@ -53,7 +53,7 @@ When the three sections above are combined, the result is a test step definition
 ## Using the updateExcel() method
 Using the updateExcel() method is the same as the writeToExcel() method; the difference being that writeToExcel() creates a new file, while the updateExcel() method replaces the information in an existing file with new data, specified by the user.
 
-Rather than adding new data to an existing file, this method replaces all existing data with the user-provided new map of data.
+Note: Rather than adding new data to an existing file, this method replaces all existing data with the user-provided new map of data.
 As a result, this method is normally used in conjunction with other data handling methods, to fulfil the “update” functionality required by the test case.
 
 An example of this implementation is seen in the addElementTableDataToExcel() method, found in the CommonDataHandlerMethods class, which updates the file with additional columns and rows of data, taken from a table in the web-app ui.
