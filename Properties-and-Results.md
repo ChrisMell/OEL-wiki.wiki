@@ -17,11 +17,11 @@ This project uses the following properties:
 | webdriver.driver | Firefox, chrome or edge | Determines the browser that the tests need to be executed on |
 | webdriver.autodownload | True | Prevents the download popup when performing download actions | 
 | _Timeout Properties (milliseconds)_ |  | |
-| Timeouts.implicitlywait | 10000 | Implicit Waits are used to ensure that Serenity does not fail a test if a web element is not immediately present on the page when you first try to use it |
+| Timeouts.implicitlywait | 10000 | Implicit Waits are used to ensure that Serenity does not fail a test if a web element is not immediately present on the page, when you first try to use it |
 | Fluentwait| 10000 |  Fluent Waits make Serenity wait for an element that is already present on the page to become visible or enabled, before interacting with it. |
 | serenity.step.delay | 50 | Time to wait for before executing steps |
 | _Screen Properties_ |  | |
-| Take.screenshots | Refer usage column for information | Set this property to have more finer control on how screenshots are taken, default is serenity.take.screenshots=BEFORE_AND_AFTER_EACH_STEP This property can take the following values: |
+| Take.screenshots | Refer to usage column for information | Set this property to have more finer control on how screenshots are taken, default is serenity.take.screenshots=BEFORE_AND_AFTER_EACH_STEP This property can take the following values: |
 |  |  | FOR_EACH_ACTION: Saves a screenshot at every web element action (like click(), typeAndEnter(), type(), typeAndTab() etc.). |
 |  |  | BEFORE_AND_AFTER_EACH_STEP: Saves a screenshot before and after every step. |
 |  |  | AFTER_EACH_STEP: Saves a screenshot after every step |
@@ -29,8 +29,8 @@ This project uses the following properties:
 |  |  | DISABLED: Doesn’t save screenshots for any steps. |
 | Browser.maximized | True | Opens browser in maximized mode |
 | _Browser Preferences_ |  | |
-| Chrome.switches | Refer usage column for info | Different preferences Chrome needs to be launched with |
-| Firefox.preferences | Refer usage column for info | Used specifically in this implementation to supress popup windows in Firefox, on clicking Download links for docx and xlsx files |
+| Chrome.switches | Refer to usage column for info | Different preferences Chrome needs to be launched with |
+| Firefox.preferences | Refer to usage column for info | Used specifically in this implementation to suppress popup windows in Firefox, on clicking Download links for docx and xlsx files |
 | _Environment Properties_ |  | |
 | Default.webdriver.base.url | [Any URL] | Default URL if a specific URL is not specified. Not specifically used for this implementation |
 | All.coalitionservices.home | Coalition Services Homepage URL | Currently points to automation environment |
