@@ -6,7 +6,7 @@ DELTAF is a test automation framework that leverages Serenity libraries, which a
 
 ### Serenity BDD
  
-Serenity is a behavior driven development (BDD) library that offers several advantages for the test team. It contains built in libraries to handle common testing requirements, helping the testers get a head start when developing test cases. It’s completely open source and has a dedicated and lively community of users that can provide answers to troubleshooting questions. Serenity comes with tools for documentation and generating detailed reports of the execution results and is highly customizable.
+Serenity is a behavior driven development (BDD) library that offers several advantages for the test team. It contains built in libraries to handle common testing requirements, helping the testers get a head start when developing test cases. It’s completely open source and has a dedicated and lively community of users that can provide answers to troubleshooting questions. Serenity comes with tools for documentation and generating detailed reports of the execution results, and is highly customizable.
  
 ### Pre-Requisite Knowledge Resources 
 
