@@ -1,5 +1,7 @@
+
 ### db.Properties 
 db.properties is a file that each user needs to create in the src/main/resources directory. It is a text file containing necessary parameters for accessing the database. Here are the parameters and their values:
+
 | Parameter | Value |
 | ----------- | ---------------- |
 | databaseName | OELCore_Automation |
