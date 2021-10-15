@@ -49,11 +49,11 @@ For your first test, we are going log in to one of the automation environments u
 ### Creating necessary files
 To streamline development, a great first step is to create the necessary files that we will need to execute test steps using Serenity BDD with Cucumber. This includes a test runner, a step definition file, a feature file, and an object repository file. We will also create packages to better organize the new code we are going to write.
 
-1. Create a demo package at the location **src/test/java** expanding the sub-directories, and right-clicking on the java package, click on the new option, and then click the package option.
-2. Create a DemoTestSuite java class by following the same actions in step 1, however you will select the 'Java Class' option this time. You will be prompted to name your java class at this point. For this demo, name your class 'DemoTestSuite'
-3. Create a DemoStepDefinitions java class in the newly created demo package created in step 1
-4. Create a demo.feature file in the location **src/test/resources/features** package. If you don't have a features package, create one at the location **src/test/resources**. Follow the same actions as in step 1 to create a new file, and name this file demo.feature. To keep features files organized, it is helpful to create sub-packages to hold files that pertain to a particular application or web portal. For an example of this, refer to the image below.
-5. Create a DemoObjects java class by following the same actions in step 1. Place this file in the demo package
+1. Create a **demo** package at the location **src/test/java** expanding the sub-directories, and right-clicking on the java package, click on the new option, and then click the package option.
+2. Create a **DemoTestSuite** java class by following the same actions in step 1, however you will select the 'Java Class' option this time. You will be prompted to name your java class at this point. For this demo, name your class 'DemoTestSuite'
+3. Create a **DemoStepDefinitions** java class in the newly created demo package created in step 1
+4. Create a **demo.feature** file in the location **src/test/resources/features** package. If you don't have a features package, create one at the location **src/test/resources**. Follow the same actions as in step 1 to create a new file, and name this file demo.feature. To keep features files organized, it is helpful to create sub-packages to hold files that pertain to a particular application or web portal. For an example of this, refer to the image below.
+5. Create a **DemoObjects** java class by following the same actions in step 1. Place this file in the demo package
 
 ![](https://raw.githubusercontent.com/ChrisMell/OEL-wiki/main/images/EndToEnd/ee.png)
 
