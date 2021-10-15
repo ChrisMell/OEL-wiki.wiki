@@ -2,7 +2,7 @@ The following section provides a high level overview of the DEL Test Automation 
 
 ### DEL Test Automation Framework (DELTAF)
  
-DELTAF is a test automation framework that leverages Serenity libraries, which allows for test cases to be quickly automated in a way that’s readable and business friendly. It's currently capable of running UI tests, but with future development, it can be extended to perform API and database testing. Testers can use a Maven command to run the test cases in Chrome, Firefox, and/or Edge browsers, which are explained in detail in the subsequent sections. DELTAF can also be integrated into CI/CD pipelines and example of which is given in the Integration with Jenkins section. 
+DELTAF is a test automation framework that leverages Serenity libraries, which allows for test cases to be quickly automated in a way that’s readable and business friendly. It's currently capable of running UI tests, but with future development, it can be extended to perform API and database testing. Testers can use a Maven command to run the test cases in Chrome, Firefox, and/or Edge browsers, which are explained in detail in the subsequent sections. DELTAF can also be integrated into CI/CD pipelines an example of which is given in the Integration with Jenkins section. 
 
 ### Serenity BDD
  
