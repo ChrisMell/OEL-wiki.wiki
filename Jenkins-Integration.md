@@ -56,20 +56,6 @@ After some time, the ‘Unlock Jenkins’ page should appear.
  
 7. Ensure the following plugins are installed:
 
-* Pipeline
-* GitHub Branch Source
-* Pipeline: GitHub Groovy Libraries
-* Pipeline: Stage View
-* Publish Over SSH
-* SSH Agent plugin
-* SSH plugin
-* Git
-* SSH Slaves
-* Html Publisher
-* LDAP Plugin
-* Email Extension
-* Serenity plugin
-
 `* Pipeline`
 `* GitHub Branch Source`
 `* Pipeline: GitHub Groovy Libraries`
