@@ -43,7 +43,7 @@ For your first test, we are going log in to one of the automation environments u
 
 ### Prerequisite Knowledge
 - [Creating a Feature file](https://github.com/ChrisMell/OEL-wiki/wiki/Feature-Files-and-Scenarios)
-- [Create a Step Definition File](https://github.com/ChrisMell/OEL-wiki/wiki/Create-a-Step-Definition-File)
+- [Creating a Step Definition File](https://github.com/ChrisMell/OEL-wiki/wiki/Create-a-Step-Definition-File)
 - [Executing tests](https://github.com/ChrisMell/OEL-wiki/wiki/Executing-Tests)
 - [Test Runners](https://github.com/ChrisMell/OEL-wiki/wiki/Test-Runners)
 
